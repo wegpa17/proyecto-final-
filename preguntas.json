@@ -1,0 +1,58 @@
+[
+    {
+        "nivel": "EXTREMO I",
+        "puntos": 400,
+        "pregunta": "Que mineral tiene la dureza mas alta en la Escala de Mohs, siendo 10?",
+        "opciones": ["Corindon", "Topacio", "Diamante", "Cuarzo"],
+        "respuesta": "Diamante"
+    },
+    {
+        "nivel": "EXTREMO I",
+        "puntos": 400,
+        "pregunta": "¿Cual es el valor aproximado de la Constante de Planck (h) en J·s?",
+        "opciones": ["6.626 x 10^-34", "1.380 x 10^-23", "9.109 x 10^-31", "2.997 x 10^8"],
+        "respuesta": "6.626 x 10^-34"
+    },
+    {
+        "nivel": "EXTREMO II",
+        "puntos": 600,
+        "pregunta": "¿Cual es el principal gas de efecto invernadero emitido por actividades humanas?",
+        "opciones": ["Metano", "oxido Nitroso", "Vapor de Agua", "Dioxido de Carbono"],
+        "respuesta": "Dioxido de Carbono"
+    },
+    {
+        "nivel": "EXTREMO II",
+        "puntos": 600,
+        "pregunta": "¿Quién fue el último emperador romano occidental, depuesto en el 476 d.C.?",
+        "opciones": ["Romulo Augústulo", "Julio Nepote", "Valentiniano III", "Odoacro"],
+        "respuesta": "Romulo Augústulo"
+    },
+    {
+        "nivel": "EXTREMO II",
+        "puntos": 600,
+        "pregunta": "Que país se considera la cuna del ajedrez moderno (con las reglas actuales)?",
+        "opciones": ["India", "Persia", "Espania", "China"],
+        "respuesta": "Espania"
+    },
+    {
+        "nivel": "EXTREMO III",
+        "puntos": 800,
+        "pregunta": "Que rama de las matematicas estudia la tasa de cambio?",
+        "opciones": ["algebra", "Geometría", "Calculo", "Estadística"],
+        "respuesta": "Calculo"
+    },
+    {
+        "nivel": "EXTREMO III",
+        "puntos": 800,
+        "pregunta": "¿Cual es la capital del estado de Sikkim en la India?",
+        "opciones": ["Guwahati", "Darjeeling", "Gangtok", "Kohima"],
+        "respuesta": "Gangtok"
+    },
+    {
+        "nivel": "EXTREMO III",
+        "puntos": 800,
+        "pregunta": "¿Cual de estas opciones no es una longitud de onda física conocida?",
+        "opciones": ["Longitud de Planck", "Longitud de De Broglie", "Longitud de Compton", "Longitud de Onda de Corte de Agujero de Gusano"],
+        "respuesta": "Longitud de Onda de Corte de Agujero de Gusano"
+    }
+]
